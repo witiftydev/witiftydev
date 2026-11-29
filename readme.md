@@ -9,6 +9,9 @@
     <a href="https://fahimahmedifty.vercel.app">
       <img src="https://img.shields.io/badge/Portfolio-fahimahmedifty.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
+    <a href="https://webimpressiontech.com">
+      <img src="https://img.shields.io/badge/Company-Web%20Impression%20Tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Impression Technologies" />
+    </a>
     <a href="https://github.com/witiftydev">
       <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-006A4E?style=for-the-badge" alt="Location" />
     </a>
@@ -19,7 +22,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently leading development and building scalable web platforms, SaaS tools, and mobile apps at **Web Impression Technologies**.
+- 🔭 Currently leading development and building scalable web platforms, SaaS tools, and mobile apps at **Web Impression Technologies** ([webimpressiontech.com](https://webimpressiontech.com)).
 - 🛠️ Focused on end-to-end product engineering — from Figma wireframes and responsive frontends to PostgreSQL schemas, cloud storage, and edge deployments.
 - 🌐 Check out my work at **[fahimahmedifty.vercel.app](https://fahimahmedifty.vercel.app)**.
 
@@ -29,10 +32,14 @@
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
-| **[CarShop](https://carshop.com.bd)** | Automotive e-commerce marketplace & dealer management platform with 360° vehicle views, Japanese auction sheet verification, and SSLCommerz payments. | Next.js, TypeScript, Prisma, Neon PostgreSQL, Cloudflare R2 |
-| **Car Backgrounding SaaS** | Automated vehicle background replacement web SaaS and Windows desktop studio powered by AI segmentation. | Next.js, Python (`u2net.onnx`), Cloudflare Workers |
+| **[Attendance System](https://atteattendance.vercel.app)** | Attendance tracking and management system built for streamlined record-keeping. | React, TypeScript, Tailwind CSS, Vercel |
 | **[Bangladesh Social Hub](https://bangladeshsocialhub.vercel.app)** | Bilingual (English & Bengali) community and service hub platform. | Next.js, TypeScript, Tailwind CSS, Vercel |
+| **[Bongexo](https://bongexo.vercel.app)** | Interactive web platform built for modern digital experiences. | Next.js, React, Tailwind CSS, Vercel |
+| **[Car Backgrounding](https://carbackgrounding.com)** | Automated vehicle background replacement SaaS and Windows desktop studio powered by AI segmentation. | Next.js, Python (`u2net.onnx`), Cloudflare |
+| **[CarShop](https://carshop.com.bd)** | Automotive e-commerce marketplace & dealer management platform with 360° vehicle views, Japanese auction sheet verification, and SSLCommerz payments. | Next.js, TypeScript, Prisma, Neon PostgreSQL, Cloudflare R2 |
+| **[Creative Edits](https://creativeedits.vercel.app)** | Creative editing showcase and digital media platform. | React, Next.js, Tailwind CSS, Vercel |
 | **Match & Moments** | Interactive two-player mobile card and memory game. | React Native, Expo Router, TypeScript |
+| **[Web Impression Technologies](https://webimpressiontech.com)** | Official digital solutions and web development platform where I serve as Tech Lead & Full-Stack Developer. | Next.js, React, TypeScript, Tailwind CSS |
 
 ---
 
