@@ -2,15 +2,12 @@
   <h1>Hi 👋, I'm Fahim Ahmed Ifty</h1>
   <h3>Full-Stack Web Developer • Mobile App Developer • UI/UX Designer</h3>
   <p>
-    Co-Founder at <a href="https://nextcode24.com"><strong>NextCode24</strong></a> • Tech Lead & Full-Stack Developer at <strong>Web Impression Technologies</strong>
+    Tech Lead & Full-Stack Developer at <strong>Web Impression Technologies</strong>
   </p>
 
   <p>
     <a href="https://fahimahmedifty.vercel.app">
       <img src="https://img.shields.io/badge/Portfolio-fahimahmedifty.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://nextcode24.com">
-      <img src="https://img.shields.io/badge/Agency-NextCode24-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NextCode24" />
     </a>
     <a href="https://github.com/witiftydev">
       <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-006A4E?style=for-the-badge" alt="Location" />
@@ -22,7 +19,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently building scalable web platforms, SaaS tools, and mobile apps at **NextCode24** (co-founded with **Sohag Sarker**) and **Web Impression Technologies**.
+- 🔭 Currently leading development and building scalable web platforms, SaaS tools, and mobile apps at **Web Impression Technologies**.
 - 🛠️ Focused on end-to-end product engineering — from Figma wireframes and responsive frontends to PostgreSQL schemas, cloud storage, and edge deployments.
 - 🌐 Check out my work at **[fahimahmedifty.vercel.app](https://fahimahmedifty.vercel.app)**.
 
@@ -33,7 +30,6 @@
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
 | **[CarShop](https://carshop.com.bd)** | Automotive e-commerce marketplace & dealer management platform with 360° vehicle views, Japanese auction sheet verification, and SSLCommerz payments. | Next.js, TypeScript, Prisma, Neon PostgreSQL, Cloudflare R2 |
-| **[NextCode24](https://nextcode24.com)** | Official agency platform for custom web, mobile, and UI/UX engineering solutions (co-built with Sohag Sarker). | Next.js, React, Tailwind CSS, TypeScript |
 | **Car Backgrounding SaaS** | Automated vehicle background replacement web SaaS and Windows desktop studio powered by AI segmentation. | Next.js, Python (`u2net.onnx`), Cloudflare Workers |
 | **[Bangladesh Social Hub](https://bangladeshsocialhub.vercel.app)** | Bilingual (English & Bengali) community and service hub platform. | Next.js, TypeScript, Tailwind CSS, Vercel |
 | **Match & Moments** | Interactive two-player mobile card and memory game. | React Native, Expo Router, TypeScript |
@@ -76,6 +72,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=catppuccin_mocha&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&theme=catppuccin_mocha" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=witiftydev&show_icons=true&theme=catppuccin_mocha&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=witiftydev&layout=compact&langs_count=8&theme=catppuccin_mocha" alt="Top Languages" />
 </div>
